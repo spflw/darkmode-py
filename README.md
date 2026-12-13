@@ -12,11 +12,11 @@ Apple Silicon (macOS 11+) or x86_64 Linux (glibc 2.17+). To install, you need
 curl and Python 3.9+; the installed CLI does not need system Python.
 
 ```sh
-curl -q -fsS --proto '=https' --tlsv1.2 'https://raw.githubusercontent.com/spflw/darkmode-py/02eca73c890709bdb0b9955d1cb4f4d7f3cf0ba1/install.sh' | sh
+curl -fsSL https://raw.githubusercontent.com/spflw/darkmode-py/main/install.sh | sh
 ```
 
-This runs the [pinned installer](https://github.com/spflw/darkmode-py/blob/02eca73c890709bdb0b9955d1cb4f4d7f3cf0ba1/install.sh) directly. A saved copy can be verified
-against SHA-256 `7c00597d931af8886c18d7f80eabbf95e81d7502b2ef1495a2971cc6b95566c0` and used to uninstall.
+The command follows `main`. For manual verification, use the
+[pinned installer](https://github.com/spflw/darkmode-py/blob/02eca73c890709bdb0b9955d1cb4f4d7f3cf0ba1/install.sh) (SHA-256: `7c00597d931af8886c18d7f80eabbf95e81d7502b2ef1495a2971cc6b95566c0`).
 
 Rerun the same command to update darkmode-py. It installs the latest stable standalone
 executable and its verified license/notices without changing other tools, shell settings,
